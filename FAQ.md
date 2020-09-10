@@ -1,4 +1,3 @@
-# FAQ
 **If something doesn't work for you.**
 Then you need to take the following steps. 
 1) Read this **FAQ**.
