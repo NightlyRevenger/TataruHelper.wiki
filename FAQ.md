@@ -73,7 +73,7 @@ As soon as possible. Be patient.
 **The app window is not displayed in the game.**  
 Perhaps the game works in fullscreen. Change the display mode to borderless or windowed.  
 ᅠ
-**The settings reset every time you restart the app. **  
+**The settings reset every time you restart the app.**  
 Try to delete `UserSettingsNew.json` here -> `%LocalAppData%\TataruHelper`  
 
 **How to move chat windows?**  
