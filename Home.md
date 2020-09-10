@@ -7,7 +7,7 @@
 ## [Italian](https://github.com/NightlyRevenger/TataruHelper/wiki/Italian)  
 ## [Korean](https://github.com/NightlyRevenger/TataruHelper/wiki/Korean)  
 ## [Polish](https://github.com/NightlyRevenger/TataruHelper/wiki/Polish)  
-## [Portuguese, Brazilian](https://github.com/NightlyRevenger/TataruHelper/wiki/Portuguese-Brazilian)  
+## [Portuguese, Brazilian](https://github.com/NightlyRevenger/TataruHelper/wiki/Portuguese,-Brazilian)  
 ## [Spanish](https://github.com/NightlyRevenger/TataruHelper/wiki/Spanish)  
 ## [Ukranian](https://github.com/NightlyRevenger/TataruHelper/wiki/Ukranian)  
 
