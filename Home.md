@@ -21,7 +21,7 @@ Yes
 
 **MacOS/Linux/DirectX9/32bit/PS4/PS5/anything versions?**  
 No, the application is created exclusively for the Windows x64 platform.  
-ᅠ
+
 **My app doesn't work!/The app doesn’t work properly! What to do?**  
 We have several solutions for this problem. You need to understand the symptoms of your problem.  
 
@@ -35,7 +35,7 @@ Make sure that you have installed Windows 7 **x64** or later (**x64** systems on
 
 **Patch day.**  
 Perhaps FFXIV released a patch and we just didn't have time to fix everything. Be patient and follow the information in the #📢announcements channel.  
-ᅠ
+
 **FFXIV process not found. But my game is running in DirectX 11 mode!**  
 There are several solutions.  
 
@@ -56,7 +56,7 @@ to reset all folder permissions to the windows default and then restart the pc.
 
 **I have two video cards - discrete and built-in. **  
 You need to open the AMD/Nvidia control panel and force which video adapter to use for playing FFXIV.  
-ᅠ
+
 **Nothing helps, can you help?**  
 You can ask for help in the questions section. It is recommended that you attach a `Log.txt file` that is located at `%LocalAppData%\TataruHelper` in the folder with the latest version of the application (`app-%number%`).  
 
@@ -72,7 +72,7 @@ As soon as possible. Be patient.
 
 **The app window is not displayed in the game.**  
 Perhaps the game works in fullscreen. Change the display mode to borderless or windowed.  
-ᅠ
+
 **The settings reset every time you restart the app.**  
 Try to delete `UserSettingsNew.json` here -> `%LocalAppData%\TataruHelper`  
 
@@ -96,7 +96,7 @@ A Make sure that you have Cutscenes/No delay option enabled. If it doesn’t hel
 
 **Google/DeepL stopped working?**  
 Due to the method we use, Google/DeepL may temporarily ban users. To avoid this, restart the app and use a VPN. Or just wait for about an hour.  
-ᅠ
+
 **The replica is translated twice/not translated.**  
 This is a bug, don't pay attention to it.  
 
