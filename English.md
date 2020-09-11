@@ -116,5 +116,5 @@ If you buy a $5 tier on patreon, you can change the color of the nickname here #
 Check out the suggestions section.  
 
 **I want to participate in the translation of the app.**  
-Take a look at the #🕵contribution section  
+Take a look at the #🕵contribution section.  
 ᅠ
