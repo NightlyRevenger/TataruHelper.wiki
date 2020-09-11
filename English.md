@@ -69,7 +69,6 @@ As soon as possible. Be patient.
 **When will the translation/real-time translation work again?**  
 As soon as possible. Be patient.  
 
-
 **The app window is not displayed in the game.**  
 Perhaps the game works in fullscreen. Change the display mode to borderless or windowed.  
 
