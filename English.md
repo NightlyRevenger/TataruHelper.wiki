@@ -54,7 +54,7 @@ Run command prompt as administrator and execute
 `secedit /configure /cfg %windir%\inf\defltbase.inf /db defltbase.sdb /verbose`  
 to reset all folder permissions to the windows default and then restart the pc.  
 
-**I have two video cards - discrete and built-in. **  
+**I have two video cards - discrete and built-in.**  
 You need to open the AMD/Nvidia control panel and force which video adapter to use for playing FFXIV.  
 
 **Nothing helps, can you help?**  
