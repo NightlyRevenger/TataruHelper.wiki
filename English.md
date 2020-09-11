@@ -28,7 +28,7 @@ We have several solutions for this problem. You need to understand the symptoms 
 **I can't install the app.**  
 You may have an antivirus or other application installed on your computer that blocks installation. Delete this app, or turn it off (but this doesn't help with some antivirus programs), or add the app to exceptions.  
 
-If you have a KERNEL32.dll error - you should install Windows Update (**KB2533623**) **KERNEL32.dll** problem. In fact, the correct solution is to install ALL available Windows updates.  
+If you have a KERNEL32.dll error - you should install Windows Update (**KB2533623**). In fact, the correct solution is to install ALL available Windows updates.  
 
 **Incorrect version of Windows/FFXIV.**  
 Make sure that you have installed Windows 7 **x64** or later (**x64** systems only). And the running game works in **DirectX 11** and **x64** mode.  
