@@ -22,7 +22,7 @@
 **在MacOS/Linux/DirectX9/32bit/PS4/PS5上可以使用吗？**  
 不可以，本程序仅能在 Windows x64位平台上使用。
 
-**Tataru Helper无法启动！/ 无法正常运作！我该怎么办? **  
+**Tataru Helper无法启动！/ 无法正常运作！我该怎么办？**  
 对于这种情况有几种办法， 但是在解决问题前您需要知道是哪里出了问题：
 
 **我不能安装Tataru Helper**  
