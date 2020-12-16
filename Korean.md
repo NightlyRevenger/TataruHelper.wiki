@@ -14,8 +14,8 @@
 **앱은 어디서 다운받을 수 있을까?**  
 여기에서 다운로드 가능합니다. - https://github.com/NightlyRevenger/TataruHelper/releases/latest/download/Setup.exe
 
-**이 앱에 적합한 게임 버전은?**  
-타타루 도우미는 글로벌 클라이언트 (EU/NA/JP) 에서만 사용할 수 있다.
+**적합한 게임 버전이 있나요?**  
+Tataru Helper는 글로벌 클라이언트(EU/NA/JP) 에서만 작동합니다.
 
 **앱이 무료 체험판에서 작동하나?**  
 예압
