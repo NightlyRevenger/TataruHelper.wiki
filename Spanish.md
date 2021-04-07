@@ -40,7 +40,7 @@ Tal vez FFXIV lanzó un parche y no tuvimos tiempo para arreglarlo. Sea paciente
 Hay varias soluciones.
 
 **Missed JSON files.**  
-Debe ir a la carpeta de la aplicación en `%LocalAppData%\TataruHelper`. Abre la carpeta con la última versión de la aplicación (`app-%number%`). Debe haber 7 archivos `*.json`. Si hay menos, háganoslo saber y le ayudaremos.
+Debe ir a la carpeta de la aplicación en `%LocalAppData%\TataruHelper`. Abre la carpeta con la última versión de la aplicación (`app-%number%`). Debe haber 4 archivos `*.json`. Si hay menos, háganoslo saber y le ayudaremos.
 
 **Antivirus.**  
 Es posible que tenga instalado un antivirus u otra aplicación que bloquee la aplicación. Elimina esta aplicación o deshabilitala (esto a veces no ayuda con algunos programas de antivirus), o añade la aplicación a las excepciones.
