@@ -40,7 +40,7 @@ Tataru Helper在理论上是不可被其他软件(FFXIV)发现的。 因为FF14�
 有几种解决方法：
 
 **丢失的 JSON 文件。**  
-您需要在电脑中找到本程序的文件夹 `%LocalAppData%\TataruHelper`。 更新Tataru Helper 到最新版本，打开文件夹(`app-%number%`)。 文件夹内应该有7个 `*.json` 文件。 如果文件夹内的 JSON 文件少于7个，请私信我们。我们很乐意帮助你。
+您需要在电脑中找到本程序的文件夹 `%LocalAppData%\TataruHelper`。 更新Tataru Helper 到最新版本，打开文件夹(`app-%number%`)。 文件夹内应该有4个 `*.json` 文件。 如果文件夹内的 JSON 文件少于4个，请私信我们。我们很乐意帮助你。
 
 **杀毒软件。**  
 您的计算机上有可能会安装杀毒软件或防火墙。有时候这些软件会阻止 Tataru Helper 正常运行。 请删除/禁用电脑上的杀毒软件或防火墙，或直接将Tataru Helper列入您杀毒软件/防火墙的白名单内。
