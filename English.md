@@ -40,7 +40,7 @@ Perhaps FFXIV released a patch and we just didn't have time to fix everything. B
 There are several solutions.  
 
 **Missed JSON files.**  
-You need to go to the application folder at `%LocalAppData%\TataruHelper`. Open the folder with the latest version of the app (`app-%number%`). There should be 7 `*.json` files. If there are fewer of them, let us know and we will help you.  
+You need to go to the application folder at `%LocalAppData%\TataruHelper`. Open the folder with the latest version of the app (`app-%number%`). There should be 4 `*.json` files. If there are fewer of them, let us know and we will help you.  
 
 **Antivirus.**  
 You may have an antivirus or other application installed on your computer that blocks the app. Delete this app, or turn it off (but this doesn't help with some antivirus programs), or add the app to exceptions.  
