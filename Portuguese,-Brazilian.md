@@ -40,7 +40,7 @@ Talvez tenha saído alguma atualização para o FFXIV e ainda não tivemos tempo
 Existem várias soluções.
 
 **Arquivos JSON não encontrados.**  
-Você precisa ir à pasta do aplicativo em `%LocalAppData%\TataruHelper`. Abra a pasta com a versão mais recente do aplicativo (`aplicativo -%number%`). Deve haver 7 arquivos `*.json` na pasta. Se houver menosde sete, avise-nos e ajudaremos.
+Você precisa ir à pasta do aplicativo em `%LocalAppData%\TataruHelper`. Abra a pasta com a versão mais recente do aplicativo (`aplicativo -%number%`). Deve haver 4 arquivos `*.json` na pasta. Se houver menosde sete, avise-nos e ajudaremos.
 
 **Antivírus.**  
 Você pode ter um antivírus ou outro aplicativo instalado no seu computador que bloqueia o uso do aplicativo. Excluir o app causador do problema ou desativá-lo (isto pode não ajudar no caso de alguns antivírus) ou adicionar o Tataru Helper às exceções do antivirus.
