@@ -1,118 +1,73 @@
-**제대로 작동하지 않는다면**  
-이렇게 해보세요.  
-1) **FAQ**.  
-를 읽어 보세요. 
-2) 도움이 되지 않으면 질문 섹션에서 질문하세요.
+# FAQ — 한국어
 
-**어떻게 작동되나요? 정지당할 수 있나요?**  
-다음과 같은 방식으로 작동합니다. 작동 원리는 ACT와 매우 유사합니다. 특정 주소의 메모리를 읽습니다. 대화를 가져오기 위해 채팅로그를 읽습니다. 줄거리를 위해 대화창을 읽습니다. 프로그램은 게임 파일을 수정하거나 대체하지 않습니다. 사용자 정보를 저장하지도 않습니다. 프로그램은 게임과 번역 엔진의 중간 역할을 합니다. (구글 번역, 딥엘, 파파고 등).  
-Tataru Helper는 추적이 불가능합니다. FFXIV는 게임내 변조를 검사하거나 시스템 프로세스를 검사하지 않습니다. ACT의 경우 DPS를 지적하여 다른 사람을 수치스럽게 한다면 당신은 정지 당할 수 있습니다. Tataru Helper를 사용하는 것은 일반적인 상황과 다르지 않을 것입니다. 당신이 텍스트를 복사하고, 구글 번역기로 번역하고, 번역문을 복사하고, 그룹 채팅에 넣는 것입니다. 이런 방식으로는 정지 당하지 않을 것입니다. 적어도 아직 당한 사람은 없습니다.
+[English](https://github.com/NightlyRevenger/TataruHelper/wiki/English) · [Русский](https://github.com/NightlyRevenger/TataruHelper/wiki/Russian) · [Українська](https://github.com/NightlyRevenger/TataruHelper/wiki/Ukrainian) · [Español](https://github.com/NightlyRevenger/TataruHelper/wiki/Spanish) · [Català](https://github.com/NightlyRevenger/TataruHelper/wiki/Catalan) · [Polski](https://github.com/NightlyRevenger/TataruHelper/wiki/Polish) · [Português (Brasil)](https://github.com/NightlyRevenger/TataruHelper/wiki/Portuguese,-Brazilian) · [한국어](https://github.com/NightlyRevenger/TataruHelper/wiki/Korean) · [简体中文](https://github.com/NightlyRevenger/TataruHelper/wiki/Chinese-Simplified) · [Italiano](https://github.com/NightlyRevenger/TataruHelper/wiki/Italian)
 
-**무엇을 번역할 수 있나요?**  
-채팅로그에 표시되는 모든 텍스트, 대화창에 담긴 스토리 대화, 컷신을 번역합니다.
+문제가 있으면 이 FAQ와 [가이드](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD)(영어)를 먼저 확인하세요. 해결되지 않으면 [Discord](https://discord.gg/bSrpbd9)에서 질문하거나 진단 아카이브(**General → Collect diagnostics**)를 첨부해 [이슈를 등록](https://github.com/NightlyRevenger/TataruHelper/issues/new/choose)해 주세요.
 
-**어디서 다운로드받을 수 있나요?**  
-여기에서 다운로드할 수 있습니다 - https://github.com/NightlyRevenger/TataruHelper/releases/latest/download/Setup.exe
+### 프로그램은 어떻게 작동하나요? 제재를 받을 수 있나요?
 
-**적합한 게임 버전이 있나요?**  
-Tataru Helper는 글로벌 클라이언트(EU/NA/JP) 에서만 작동합니다.
+원리는 ACT와 비슷합니다. 알려진 주소에서 게임 메모리를 읽어, 채팅은 채팅 로그에서, 스토리는 대화 상자에서 가져옵니다. 게임이나 게임 파일을 수정하지 않고, 사용자 데이터를 저장하지도 않습니다. 게임과 선택한 번역 엔진(Google Translate, DeepL 등) 사이의 중개자일 뿐입니다. Square Enix 규정은 일반적으로 서드파티 도구를 금지하지만, 이런 방식이 탐지되거나 제재된 사례는 알려진 바 없습니다. 문장을 복사해 브라우저에서 번역하고 결과를 붙여넣는 것과 크게 다르지 않습니다. 다만 아무것도 보장할 수 없으며, 사용은 본인 책임입니다.
 
-**무료 체험판에서도 사용할 수 있나요?**  
-예압
+### 무엇을 번역하나요?
 
-**macOS/리눅스/DirectX9/32비트/PS4/PS5/ 에서도?**  
-아니오, 이 프로그램은 윈도우 64비트 전용으로 개발되고 있습니다.
+채팅 로그에 올라오는 모든 것, 말풍선 속 스토리 대화, 컷신 자막입니다.
 
-**켜지지 않아!/제대로 작동하지 않아! 어떻게 해야 하나요?**  
-우리는 이 문제에 대해 몇 가지 해결책을 가지고 있습니다. 문제의 증상을 이해할 필요가 있습니다.
+### 어디서 받고 무엇이 필요한가요?
 
-**프로그램을 설치할 수 없어요.**  
-컴퓨터에 설치를 차단하는 바이러스 백신 또는 기타 응용 프로그램이 설치되어 있을 수 있습니다. 프로그램을 삭제하거나 종료하거나(하지만 일부 백신 프로그램에서는 이 기능이 도움이 안될수 있음), 예외에 앱을 추가하십시오.
+[Setup.exe](https://github.com/NightlyRevenger/TataruHelper/releases/latest/download/Setup.exe)를 내려받으세요. 64비트 Windows 10 또는 11과 DirectX 11(64비트 클라이언트)로 실행한 게임이 필요합니다. .NET을 따로 설치할 필요는 없습니다. 글로벌 클라이언트(EU/NA/JP)에서 작동하며, 무료 체험판도 가능합니다.
 
-KERNEL32.dll 오류가 발생하는 경우 Windows Update(**KB2533623**)를 설치해야 합니다. 사실, 좋은 해결책은 설치할 수 있는 모든 Windows 업데이트를 설치하는겁니다.
+### Linux, macOS, 콘솔에서도 되나요?
 
-**Windows/FFXIV 버전이 잘못됨.**  
-윈도우 7 이상이 설치되어 있는지 확인하세요(64비트 시스템만 해당) 그리고 게임을 **DirectX11 64비트 ** 모드로 실행시키세요.
+Linux: 게임을 Wine으로 실행하면 가능합니다. [Linux에서 TataruHelper 사용하기](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Linux.md)(영어)를 참고하세요. macOS, 32비트 클라이언트, DirectX 9, PlayStation은 지원하지 않습니다.
 
-**패치 당일**  
-아마 FFXIV가 업데이트될 것입니다. 우리는 모든 걸 고칠 시간이 없습니다. 인내심을 갖고 #📢announcements channel 의 정보를 따르십시오.
+### 설치할 수 없어요 / 백신이 막아요.
 
-**FFXIV 프로세스를 찾을 수 없음. 하지만 내 게임은 DirectX 11 모드로 실행되고 있어!**  
-몇 가지 해결책이 있습니다.
+Windows SmartScreen은 아직 알려지지 않은 모든 프로그램에 경고를 띄웁니다. **추가 정보**를 누른 뒤 **실행**을 선택하세요. 일부 백신은 다른 프로그램의 메모리를 읽는 동작에 반응합니다. 예외 목록에 추가하세요(프로그램은 `%LocalAppData%\TataruHelper`에 있습니다). KERNEL32.dll 오류가 나면 대기 중인 Windows 업데이트를 모두 설치하세요.
 
-**JSON 파일 누락.**  
-프로그램 폴더로 이동하십시오. `%LocalAppData%\TataruHelper` 최신 버전의 프로그램이 있는 폴더를 여십시오. (`app-%number%`) 4 `*.json` 파일이 있어야 합니다. 만약 부족하다면, 우리에게 알려주면 우리가 도와드립니다.
+### 게임이 실행 중인데 “Couldn't find FFXIV process”가 나와요.
 
-**백신 프로그램.**  
-컴퓨터에 설치를 차단하는 바이러스 백신 또는 기타 응용 프로그램이 설치되어 있을 수 있습니다. 프로그램을 삭제하거나 종료하거나(하지만 일부 백신 프로그램에서는 이 기능이 도움이 안될수 있음), 예외에 앱을 추가하십시오.
+순서대로 확인하세요. 게임이 Tataru Helper보다 먼저 실행되었는지(또는 최소한 실행 중인지), Tataru Helper가 관리자 권한으로 실행되는지(스스로 요청하니 취소하지 마세요), 게임이 DirectX 9가 아닌 DirectX 11을 쓰는지, Overwolf나 RivaTuner 같은 오버레이가 게임에 주입되어 있지 않은지, 그래픽 카드가 두 개인 노트북에서 게임과 프로그램이 같은 카드를 쓰는지. 그래도 안 되면 관리자 권한 명령 프롬프트에서 `secedit /configure /cfg %windir%\inf\defltbase.inf /db defltbase.sdb /verbose`로 폴더 권한을 초기화하고 컴퓨터를 다시 시작하세요.
 
-**컴퓨터에 Overwolf/Rivatuner/등 이 설치되어 있어요.**  
-게임 오버레이가 있는 경우 비활성화하세요.
+### 상태는 정상인데 아무것도 번역되지 않아요.
 
-**사용자 권한 명령.**  
-사용자 권한에 문제가 있을 수 있습니다. 따라서 윈도우 기본 설정으로 재설정해야 합니다.  
-관리자 권한으로 명령 프롬프트 실행 및 실행  
-`secedit /configure /cfg %windir%\inf\defltbase.inf /db defltbase.sdb /verbose`  
-모든 폴더 권한을 Windows 기본값으로 재설정한 다음 PC를 다시 시작하세요.
+가이드(영어)의 [“When nothing is translated”](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD#when-nothing-is-translated)를 보세요. 게임의 채팅 메시지 유형, **FF Language**, 채널 체크박스, 다른 엔진을 확인합니다.
 
-**두 장의 그래픽카드를 사용하고 있어요**  
-AMD/NVIDIA 제어판을 열어 FFXIV를 플레이할 그래픽카드를 설정해야 합니다.
+### 엔진이 작동을 멈췄어요.
 
-**아무것도 도움이 되지 않았어요, 어떻게 하죠?**  
-질문 섹션에서 직접 질문해볼 수 있습니다. `%LocalAppData%\TataruHelper` 폴더의 최신 버전의 프로그램 폴더(`app-%number%`)에서 Log.txt 파일을 첨부해 질문하는걸 추천합니다.
+무료 엔진은 웹 인터페이스를 통해 쓰이므로, 특히 요청이 연달아 많을 때 서비스가 한동안 요청을 거부할 수 있습니다. 그러면 프로그램이 다음으로 켜 둔 엔진으로 자동 전환합니다. 한 시간쯤 기다리거나, 프로그램을 다시 시작하거나, VPN을 쓰거나, Translation 페이지에서 다른 엔진을 고르세요. 본인 키를 쓰는 엔진(DeepL API, OpenAI 등)에는 이 문제가 없습니다. 모두에게 엔진이 고장 났다면 [알려 주세요](https://github.com/NightlyRevenger/TataruHelper/issues/new/choose).
 
-**프레임이 떨어져요** 게임 설정에서 "게임이 비활성화 상태일 때 프레임 제한" 옵션이 체크 해제되어 있는지 확인해보세요. `시스템 설정-> 디스플레이 설정-> 프레임 레이트-> 게임이 비활성화 상태일 때 프레임 제한` 체크되어 있다면, 체크를 푸세요.
+### 설정과 로그는 어디에 있나요? 백업은 어떻게 하나요?
 
-**패치는 언제 나오나요?**  
-가능한 한 빨리. 기다려주세요.
+설정과 `Log.txt`는 `%AppData%\TataruHelper`에 있습니다. 설정을 백업하려면 그곳의 `UserSettingsNew.json`을 복사하세요. 프로그램 본체는 `%LocalAppData%\TataruHelper`에 있습니다. Linux에서는 게임의 Wine 프리픽스 안에 있습니다: [여기를 참고](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Linux.md#when-something-goes-wrong). **Collect diagnostics**가 로그를 대신 묶어 줍니다.
 
-**실시간 번역은 언제 다시 가능한가요?**  
-가능한 한 빨리, 기다려주세요.
+### 프로그램은 어떻게 업데이트되나요?
 
-**창이 게임에 표시되지 않아요**  
-게임이 전체화면 모드일 수 있습니다. 모드를 테두리 없음 또는 창 모드로 바꾸세요.
+자동으로 됩니다. 새 버전이 백그라운드에서 내려받아져 프로그램을 다시 시작할 때 설치됩니다. **General → Tataru Updates**에서 버전을 확인하고 바로 점검할 수 있습니다. 이를 위해 `Setup.exe`를 다시 실행할 필요는 없습니다.
 
-**설정이 껐다 킬 때마다 초기화돼요**  
-`%LocalAppData%\TataruHelper` 에 있는 `UserSettingsNew.json` 를 지워보세요.
+### 글꼴, 색상, 단축키는 어떻게 바꾸나요?
 
-**채팅 창을 어떻게 옮기나요?**  
-마우스 통과 옵션을 체크 해제하세요. 그리고 창의 윗부분을 드래그해보세요.
+글꼴, 색상, 동작은 Appearance 페이지, 단축키는 Hotkeys 페이지, 채팅 채널 색상은 Translation 페이지에 있습니다. 모두 [가이드](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD)(영어)에 설명되어 있습니다. 시스템이나 다른 프로그램이 쓰는 조합은 지정할 수 없고, 같은 조합을 두 번 쓸 수도 없습니다.
 
-**글꼴 색은 어떻게 바꾸나요?**  
-번역 설정 탭에서 바꿀 수 있습니다. 각 대화별로 색을 지정할 수 있습니다.
+### 그래픽 카드가 두 개이거나 Overwolf, RivaTuner 등 오버레이가 있어요.
 
-**단축키는 어떻게 설정하나요?**  
-창 설정 탭에서 단축키를 설정할 수 있습니다. Ctrl/Shift/Alt + 아무 키 또는 Ctrl+Shift+Alt + 아무 키 조합 사용을 추천합니다. 키 조합은 반복되어선 안됩니다. 키를 할당할 수 없는 경우, 다른 프로그램 또는 시스템이 키 조합을 사용 중 일 수 있습니다. 예시: CTRL+Q, CTRL+ALT+R, SHIFT+ALT+CTRL+T, ALT+SHIFT+Y, SHIFT+CTRL+G, 등등
+게임 오버레이를 끄세요. 그래픽 카드가 두 개라면 AMD/Nvidia 제어판에서 게임이 쓸 카드를 지정하세요.
 
-**설정을 백업할 수 있나요?**  
-`%LocalAppData%\TataruHelper` 에 있는 `UserSettingsNew.json` 파일을 백업해놓으세요.
+### 프로그램을 켜면 FPS가 떨어져요.
 
-**외국인과 대화할 때 번역하는 방법이 있나요?**  
-별개의 창을 만들어 `/echo` 채팅(혼잣말)을 번역하세요. `/echo` 할말 (`/e 할말`) 로 쓸 수 있습니다.
+게임에서 “Limit frame rate when client is inactive”가 꺼져 있는지 확인하세요: System Configuration → Display Settings → Frame rate.
 
-**번역이 한 줄씩 밀려요**  
-컷씬/딜레이 없음 옵션을 체크하세요. 도움이 되지 않을 경우, 최근에 패치가 있었고 아직 이 기능을 수정하지 못한겁니다.
+### 대사가 두 번 번역되거나, 늦거나, 번역되지 않아요.
 
-**Google/DeepL 이 작동을 안해요**  
-번역에 사용하는 방법 때문에 Google/DeepL 은 임시로 차단당할 수 있습니다. 피하기 위해서는 프로그램을 껐다 키거나 VPN을 사용하세요. 혹은 그냥 1시간 기다려보세요.
+게임 패치 직후에는 텍스트를 읽는 방식을 업데이트해야 할 수 있습니다. [Discord](https://discord.gg/bSrpbd9)의 공지를 확인하세요. 그렇지 않으면 위의 “아무것도 번역되지 않아요”를 보고, 제보할 때 진단 아카이브를 첨부해 주세요.
 
-**가끔씩 두번 번역되거나 번역되지 않아요.**  
-대부분은 버그입니다. 신경쓰지 마세요
+### 외국인과 대화하려고 내 글을 번역하려면?
 
-**번역 창을 OBS에 추가할 수 있나요?**  
-이건 아직 불가능합니다. 추후 계획되어 있는 기능입니다. 지금으로선 그냥 전체 화면을 캡처하는 수밖에 없습니다.
+별도의 채팅 창을 추가하고 필터에서 Echo 채널을 고른 뒤, 게임에서 `/e 내용`으로 쓰세요.
 
-**GitHub에 최신 코드가 있나요?**  
-Yes.
+### 번역을 OBS에 넣을 수 있나요?
 
-**프로젝트를 지원하고 싶어요**  
-#💰donate 섹션에서 지원할 수 있어요.
+별도 소스로는 아직 안 됩니다. 지금은 전체 화면이나 게임 창을 캡처하세요.
 
-**Discord 채널에서 색깔 닉네임을 갖고싶어요**  
-Patreon에서 $5 티어를 구매하면 #🎨patrons 섹션에서 색을 변경할 수 있습니다.
+### 어떻게 도울 수 있나요?
 
-**제안할 게 있어요**  
-suggestions 섹션을 확인해보세요.
-
-**번역과 관련해 기여하고 싶어요**  
-#🕵contribution 섹션을 확인해보세요.
+[Crowdin](https://crowdin.com/project/tataru-helper)에서 인터페이스를 번역하거나, [pull request](https://github.com/NightlyRevenger/TataruHelper/blob/master/CONTRIBUTING.md)로 코드를 보내거나, 프로젝트를 주변에 알려 주세요. 질문과 아이디어는 [Discord](https://discord.gg/bSrpbd9)에서 환영합니다.

@@ -1,118 +1,73 @@
-**Si algo no funciona.**  
-Prueba a dar los siguientes pasos.  
-1) Lea esto **FAQ**.  
-2) Si nada ayudó, haga su pregunta en la sección de preguntas.
+# FAQ — Español
 
-**¿Cómo funciona la aplicación? ¿Puedo ser baneado?**  
-La aplicación funciona de la siguiente manera. El principio de funcionamiento es muy similar al ACT. La aplicación lee la memoria en direcciones específicas. Para el chat, leemos el chatlog. Para la trama, leemos las burbujas. La aplicación no modifica o reemplaza archivos de juego. No almacenamos la información del usuario. La aplicación es un intermediario entre el juego y los motores de traducción (por ejemplo, Google Translate, DeepL, Papago, etc.).  
-Tataru Helper es imposible de detectar. FFXIV no comprueba su inyección o escanea los procesos de su sistema. Para ACT, si se puede banear si se avergüenza a otras personas señalando su DPS. Usar Tataru Helper se distingue de esta situación - usted copió el texto, lo tradujo en Google Translate, copió la respuesta e insertó en un chat de grupo. De esta manera no podrás ser baneado. Al menos nadie lo ha sido todavía.
+[English](https://github.com/NightlyRevenger/TataruHelper/wiki/English) · [Русский](https://github.com/NightlyRevenger/TataruHelper/wiki/Russian) · [Українська](https://github.com/NightlyRevenger/TataruHelper/wiki/Ukrainian) · [Español](https://github.com/NightlyRevenger/TataruHelper/wiki/Spanish) · [Català](https://github.com/NightlyRevenger/TataruHelper/wiki/Catalan) · [Polski](https://github.com/NightlyRevenger/TataruHelper/wiki/Polish) · [Português (Brasil)](https://github.com/NightlyRevenger/TataruHelper/wiki/Portuguese,-Brazilian) · [한국어](https://github.com/NightlyRevenger/TataruHelper/wiki/Korean) · [简体中文](https://github.com/NightlyRevenger/TataruHelper/wiki/Chinese-Simplified) · [Italiano](https://github.com/NightlyRevenger/TataruHelper/wiki/Italian)
 
-**¿Qué puede traducir la aplicación?**  
-La aplicación traduce todo el texto que pasa por el chatlog, la historia que aparece en burbujas y escenas.
+Si algo no funciona, repasa esta FAQ y la [guía](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD) (en inglés). Si no basta, pregunta en [Discord](https://discord.gg/bSrpbd9) o [abre un issue](https://github.com/NightlyRevenger/TataruHelper/issues/new/choose) con el archivo de diagnóstico (**General → Collect diagnostics**).
 
-**¿Dónde puedo descargar la aplicación?**  
-Puedes descargarla aquí - https://github.com/NightlyRevenger/TataruHelper/releases/latest/download/Setup.exe
+### ¿Cómo funciona la aplicación? ¿Pueden banearme?
 
-**¿Qué versión del juego es compatible para esta aplicación?**  
-Tataru Helper solo está disponible para el cliente global (EU/NA/JP).
+El principio es parecido al de ACT: la aplicación lee la memoria del juego en direcciones conocidas, el registro del chat para el chat y los cuadros de diálogo para la historia. No modifica el juego ni sus archivos, y no guarda tus datos. Hace de intermediaria entre el juego y el motor de traducción que elijas (Google Translate, DeepL, etc.). Las normas de Square Enix prohíben en general las herramientas de terceros, pero no se conoce que algo así se detecte ni se castigue: usarla se parece mucho a copiar una línea, traducirla en el navegador y pegar la respuesta. No podemos prometer nada; la usas bajo tu responsabilidad.
 
-**¿Funciona la aplicación con la prueba gratuita "Free Trial"?**  
-Sí
+### ¿Qué puede traducir?
 
-**¿Funciona en versiones de MacOS/Linux/DirectX9/32bit/PS4/PS5/otros?**  
-No, la aplicación se crea exclusivamente para la plataforma Windows x64.
+Todo lo que llega al registro del chat, los diálogos de la historia en los bocadillos y los subtítulos de las escenas.
 
-**¡Mi aplicación no funciona!/¡La aplicación no funciona correctamente! ¿Qué hago?**  
-Tenemos varias soluciones para este problema. Necesitas entender el origen de tu problema.
+### ¿Dónde la descargo y qué necesita?
 
-**No puedo instalar la aplicación.**  
-Es posible que tengas un antivirus u otra aplicación instalada en tu ordenador que bloquee la instalación. Elimina esta aplicación o deshabilitala (esto a veces no ayuda con algunos programas de antivirus), o añade la aplicación a las excepciones.
+Descarga [Setup.exe](https://github.com/NightlyRevenger/TataruHelper/releases/latest/download/Setup.exe). Necesita Windows 10 u 11 de 64 bits y el juego en DirectX 11 (cliente de 64 bits). No hay que instalar .NET. Funciona con el cliente global (EU/NA/JP), también con la prueba gratuita.
 
-Si tiene un error de KERNEL32.dll - debe instalar Windows Update (**KB2533623**). De hecho, la solución correcta es instalar TODAS las actualizaciones disponibles de Windows.
+### ¿Funciona en Linux, macOS o consolas?
 
-**Versión incorrecta de Windows/FFXIV.**  
-Asegúrese de que ha instalado Windows 7 **x64** o posterior ( sistemas**x64** solamente). Y que el juego en ejecución funciona en modo **DirectX 11** y **x64**.
+Linux: sí, cuando el juego se ejecuta bajo Wine; véase [TataruHelper en Linux](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Linux.md) (en inglés). macOS, el cliente de 32 bits, DirectX 9 y PlayStation: no.
 
-**Día de parche.**  
-Tal vez FFXIV lanzó un parche y no tuvimos tiempo para arreglarlo. Sea paciente y siga la información en el canal #📢announcements.
+### No puedo instalarla / el antivirus protesta.
 
-**FFXIV process not found. ¡Pero mi juego se está ejecutando en modo DirectX 11!**  
-Hay varias soluciones.
+SmartScreen avisa de cualquier programa que aún no conoce: pulsa **Más información** y luego **Ejecutar de todas formas**. Algunos antivirus reaccionan a que la aplicación lea la memoria de otro programa; añádela a las excepciones (está en `%LocalAppData%\TataruHelper`). Si aparece un error de KERNEL32.dll, instala todas las actualizaciones pendientes de Windows.
 
-**Missed JSON files.**  
-Debe ir a la carpeta de la aplicación en `%LocalAppData%\TataruHelper`. Abre la carpeta con la última versión de la aplicación (`app-%number%`). Debe haber 4 archivos `*.json`. Si hay menos, háganoslo saber y le ayudaremos.
+### «Couldn't find FFXIV process», pero el juego está abierto.
 
-**Antivirus.**  
-Es posible que tenga instalado un antivirus u otra aplicación que bloquee la aplicación. Elimina esta aplicación o deshabilitala (esto a veces no ayuda con algunos programas de antivirus), o añade la aplicación a las excepciones.
+Comprueba por orden: que el juego se haya iniciado antes que Tataru Helper (o al menos esté en marcha); que Tataru Helper se ejecute como administrador (lo pide solo; no canceles); que el juego use DirectX 11 y no DirectX 9; que no haya overlays como Overwolf o RivaTuner inyectados en el juego; que en un portátil con dos tarjetas gráficas el juego y la aplicación usen la misma. Si sigue igual: restablece los permisos de carpetas con `secedit /configure /cfg %windir%\inf\defltbase.inf /db defltbase.sdb /verbose` en un símbolo del sistema como administrador y reinicia el equipo.
 
-**Tengo instalado Overwolf/Rivatuner/etc en mi computadora.**  
-Si tienes alguna superposición en el juego - desactívala.
+### El estado es correcto, pero no se traduce nada.
 
-**User Permissions command.**  
-Puede tener un problema con los permisos. Así que debería restablecerlos por defecto.  
-Ejecute el símbolo del comando como administrador y ejecute  
-`secedit /configure /cfg %windir%\inf\defltbase. nf /db defltbase.sdb /verbose`  
-para restablecer todos los permisos de carpeta a las ventanas por defecto y luego reiniciar el ordenador.
+Véase [«When nothing is translated»](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD#when-nothing-is-translated) en la guía (en inglés): los tipos de mensaje de chat en el juego, el **FF Language**, las casillas de canales, otro motor.
 
-**Tengo dos tarjetas de vídeo - dedicada e incorporadas.**  
-Debe abrir el panel de control AMD/Nvidia y forzar qué adaptador de vídeo deberá usar para jugar a FFXIV.
+### Un motor dejó de funcionar.
 
-**Nada sirvió de ayuda, ¿Me pueden ayudar?**  
-Puedes pedir ayuda en la sección de preguntas. Se recomienda adjuntar un log `. archivo xt` que se encuentra en `%LocalAppData%\TataruHelper` en la carpeta con la última versión de la aplicación (`app-%number%`).
+Los motores gratuitos se usan a través de sus interfaces web y un servicio puede rechazar peticiones durante un tiempo, sobre todo tras muchas seguidas. La aplicación pasa entonces sola al siguiente motor activado. Puedes esperar una hora, reiniciar la aplicación, usar una VPN o elegir otro motor en la página Translation. Los motores con tu propia clave (DeepL API, OpenAI y otros) no tienen este problema. Si un motor falla para todos, [avísanos](https://github.com/NightlyRevenger/TataruHelper/issues/new/choose).
 
-**Los Fps bajan al usar la aplicación.**  
-Asegúrese de que no ha activado la casilla de verificación "Limit frame rate when client is inactive" en la configuración del juego. `System Configuration -> Display Settings -> Frame rate -> Limit frame rate when client is inactive`. Si es así, desmarque esto.
+### ¿Dónde están los ajustes y el registro? ¿Cómo hago una copia?
 
-**¿Cuándo lanzaran una actualización?**  
-Tan pronto como sea posible. Se paciente.
+Los ajustes y `Log.txt` están en `%AppData%\TataruHelper`; para copiar tus ajustes, copia de ahí `UserSettingsNew.json`. El programa está en `%LocalAppData%\TataruHelper`. En Linux están dentro del prefijo de Wine del juego: [véase aquí](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Linux.md#when-something-goes-wrong). **Collect diagnostics** empaqueta el registro por ti.
 
-**¿Cuándo volverá a funcionar la traducción/traducción en tiempo real?**  
-Tan pronto como sea posible. Sea paciente.
+### ¿Cómo se actualiza la aplicación?
 
-**La ventana de la aplicación no se muestra en el juego.**  
-Tal vez el juego funcione en pantalla completa. Cambia el modo de visualización a " borderless or windowed".
+Sola: las versiones nuevas se descargan en segundo plano y se instalan al reiniciar el programa. **General → Tataru Updates** muestra la versión y puede comprobar al momento. No hace falta ejecutar `Setup.exe` otra vez.
 
-**Los ajustes se restablecen cada vez que reinicia la aplicación.**  
-Intente eliminar `UserSettingsNew. son` aquí -> `%LocalAppData%\TataruHelper`
+### ¿Cómo cambio la fuente, los colores o los atajos?
 
-**¿Cómo mover las ventanas de chat?**  
-Debe desmarcar la opción Clic a través. Y simplemente arrastre la ventana sobre el borde superior de la ventana.
+La fuente, los colores y el comportamiento están en la página Appearance; los atajos en Hotkeys; los colores de los canales de chat en Translation. Todo está en la [guía](https://github.com/NightlyRevenger/TataruHelper/blob/master/Documents/Guide.MD) (en inglés). Una combinación usada por el sistema u otro programa no se puede asignar, y cada una solo se puede usar una vez.
 
-**¿Cómo cambiar el color de la fuente?**  
-Puedes cambiarlo en la pestaña Configuración de traducción. Haga clic en la casilla de colores.
+### Tengo dos tarjetas gráficas, Overwolf, RivaTuner u otro overlay.
 
-**¿Como asignar atajos de teclado?**  
-Puedes asignar teclas de acceso directo en la pestaña de comportamiento. Debería usar Ctrl/Mayús/Alt + Cualquier tecla o combinación de Ctrl+Mayús+Alt + Cualquier tecla, etc. Las asignaciones no deben repetirse. Si no puede asignar una clave, está ocupada por la aplicación o el sistema. Ejemplo: CTRL+Q, CTRL+ALT+R, SHIFT+ALT+CTRL+T, ALT+SHIFT+Y, SHIFT+CTRL+G, etc.
+Desactiva los overlays del juego. Con dos tarjetas gráficas, fuerza el uso de una para el juego en el panel de control de AMD/Nvidia.
 
-**¿Puedo respaldar archivos de configuración?**  
-Solo copia `UserSettingsNew.json` en esta carpeta -> `%LocalAppData%\TataruHelper`
+### Bajan los FPS con la aplicación abierta.
 
-**¿Cómo traducir su texto para hablar con extranjeros?**  
-Crea una ventana separada y selecciona traducir `/echo` chat. Puedes escribir en `/echo` chat (`/e mensaje`).
+En el juego, comprueba que «Limit frame rate when client is inactive» esté desactivado: System Configuration → Display Settings → Frame rate.
 
-**¿Retraso de un mensaje?**  
-Asegúrese de que tiene activada la opción de Retraso de Curscenes/No Delay. Si no te ayuda - hubo un parche recientemente y todavía no hemos tenido tiempo para arreglar esta característica.
+### La línea se traduce dos veces, tarde o nada.
 
-**¿Google/DeepL ha dejado de funcionar?**  
-Debido al método que utilizamos, Google/DeepL puede dejar de funcionar temporalmente. Para evitar esto, reinicie la aplicación y utilice una VPN. O espere aproximadamente una hora.
+Justo después de un parche del juego puede hacer falta actualizar la forma de leer el texto; sigue los anuncios en [Discord](https://discord.gg/bSrpbd9). Si no, mira «no se traduce nada» arriba y adjunta el archivo de diagnóstico al informar.
 
-**La réplica está traducida dos veces/no traducida.**  
-Esto es un error, no preste atención a ella.
+### ¿Cómo traduzco mi propio texto para hablar con extranjeros?
 
-**¿Cómo puedo añadir una ventana de traducción al OBS?**  
-Esto no está disponible actualmente. Esta funcionalidad está prevista en el futuro. Puedes capturar toda la pantalla por ahora.
+Añade una ventana de chat aparte, elige el canal Echo en su filtro y escribe en el juego `/e tu texto`.
 
-**¿Tienes código actualizado en GitHub?**  
-Sí.
+### ¿Puedo poner la traducción en OBS?
 
-**Quiero apoyar el proyecto.**  
-Puedes apoyar el proyecto en la sección #💰donate.
+Como fuente independiente todavía no; de momento captura toda la pantalla o la ventana del juego.
 
-**¿Cómo obtengo un apodo de color en discord?**  
-Si compra un nivel de 5 $ en patrón, puede cambiar el color del apodo aquí #🎨patrons.
+### ¿Cómo puedo ayudar?
 
-**Tengo algunas sugerencias.**  
-Consulta la sección de sugerencias.
-
-**Quiero participar en la traducción de la aplicación.**  
-Echa un vistazo a la sección de #🕵contribution section.
+Traduce la interfaz en [Crowdin](https://crowdin.com/project/tataru-helper), envía código con un [pull request](https://github.com/NightlyRevenger/TataruHelper/blob/master/CONTRIBUTING.md) o habla del proyecto a otros. Las preguntas y las ideas son bienvenidas en [Discord](https://discord.gg/bSrpbd9).
